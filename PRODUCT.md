@@ -49,3 +49,6 @@ No separate Journal screen. Keep writing directly under the mood grid; archive o
 
 ## Capture confirmation — 31 Dec 2026
 New entries require a chosen mood; written reflections remain optional. Confirmation replaces redirect/toast on successful capture: green gradient on the action, temporary lock, then smooth reset on the capture view. Historical text-only records remain editable.
+
+## Unified time context — 31 Dec 2026
+A single time selector above the mood cards (right now / today / tonight) replaces the duplicate selectors for mood and note. It defaults to right now. Today and tonight are period reflections, listed in daily/monthly reports but excluded from hourly bins. Actual save time, old entry IDs and unmodified legacy independent scopes remain intact.

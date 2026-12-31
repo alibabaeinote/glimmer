@@ -15,3 +15,5 @@ Dates: 31 Dec 2026, decisions consolidated from prototype iteration.
 - D11 · Move the two navigation tabs above content; text only. The primary capture action «ثبت این لحظه» is fixed at the bottom on capture only, no duplicate CTA. Remove standalone notes shortcut from home.
 
 - D12 · New capture requires one mood plus selected time context (default now), text remains optional. On successful commit the CTA briefly locks and becomes green; stay in capture and reset after 1.7s. Existing no-mood historical entries remain editable. No duplicate submit during confirmation.
+
+- D13 · One capture-time selector (Right now / Today / Tonight), default now; shared mood and moment context. Day and night are not hourly points. Keep historical independent scopes and timestamps on edit unless the selector is explicitly changed; backup preserves night. Supersedes D04 separate selection.

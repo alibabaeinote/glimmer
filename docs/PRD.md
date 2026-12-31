@@ -12,7 +12,7 @@ Persian-reading people who want a gentle self-reflection ritual, especially afte
 - Keep the notebook private and retain control of my data.
 
 ## Current release
-- Default capture: live local Persian calendar/time; eight mood cards; select one mood required, now/day context with now default; optional moment, life anchor, detail; default moment is now, alternatives today/tonight.
+- Default capture: live local Persian calendar/time; eight mood cards; one shared now/today/tonight time context above the mood grid, now default; one required mood; optional moment, life anchor, detail. No separate note scope. Evening and day reflections are non-hourly.
 - Save a mood alone, or mood plus moment, anchor or both; attach mood once. Historic text-only entries remain editable. Review daily recorded hourly moods, distinct general-day reflections, monthly calendar/distribution, and notes search/filter/edit/delete.
 - Export/import JSON; nothing sent to a backend by the current app. On a hosted public page, the host may log access metadata; writing remains local. Different origins/devices do not share data.
 - Responsive RTL, expressive but calm animation, reduced motion.

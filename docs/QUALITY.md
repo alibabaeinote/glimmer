@@ -5,7 +5,7 @@ Run node test.cjs from root: load, empty state, save Persian moment/anchor/mood 
 ## Manual acceptance tests (complete for each change that affects path)
 1. 360, 390, 440px and desktop: no horizontal overflow; labels wrap; bottom nav never covers last action; keyboard can reach controls. Verify iOS Safari separately when device access allows.
 2. Capture mood-only and moment+asset: save once, no duplicates, confirm dashboard and journal. Deselect/reselect and keyboard selection; focus visible; no dark border on selected card, white symbol.
-3. Now/day scope: actual time at click, including change of minute/day; day reflection not hourly bin. Edit historical record and check same id/timestamps, old labels unchanged.
+3. One scope group above mood cards (now/today/tonight); no repeat below. Actual time at click, including change of minute/day; day and night reflections not hourly bins. Legacy independent scopes retained unless explicitly changed; import and export preserve night. Edit historical record and check same id/timestamps, old labels unchanged.
 4. Empty state, invalid orphan detail, failed write, duplicate import, malformed/oversized import, export→import roundtrip; never claim success if mutation fails. Confirm delete only selected note.
 5. Month boundaries, timezone and date formatting (including Persian months and Saturday start); previous/next navigation and compare current day.
 6. Reduced motion preference off/on; finite touch animations, header stays constant; no gesture-only interaction. Contrast and font legibility; no extra analytics or access requests.
